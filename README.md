@@ -34,3 +34,14 @@ A premium, futuristic, production-ready personal portfolio website built for Md 
 ## Customization
 - To update content, edit `data/portfolio-data.ts`.
 - To update styling, edit `tailwind.config.ts` or `app/globals.css`.
+
+## Contact Form
+The contact form uses a Next.js API route to send messages via [Resend](https://resend.com).
+
+### Setup
+1. Create a [Resend](https://resend.com) account and obtain an API Key.
+2. Verify your domain or use the Resend testing sandbox.
+3. Configure the following Environment Variables in your Vercel project settings:
+   - `RESEND_API_KEY`: Your Resend API key.
+   - `CONTACT_TO_EMAIL`: The email address where you want to receive messages.
+

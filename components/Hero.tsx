@@ -86,10 +86,10 @@ export default function Hero() {
             {/* Social links */}
             <div className="flex items-center gap-4 pt-6 border-t border-zinc-200 dark:border-zinc-900 w-full">
               <span className="text-xs font-mono text-zinc-500 uppercase tracking-widest">Connect:</span>
-              <a href={PORTFOLIO_DATA.personal.github} target="_blank" className="p-2.5 rounded-lg bg-zinc-200 dark:bg-zinc-900 border border-zinc-300 dark:border-zinc-800 text-zinc-700 dark:text-zinc-400 hover:text-black dark:hover:text-white transition-colors" aria-label="GitHub">
+              <a href={PORTFOLIO_DATA.personal.github} target="_blank" rel="noopener noreferrer" className="p-2.5 rounded-lg bg-zinc-200 dark:bg-zinc-900 border border-zinc-300 dark:border-zinc-800 text-zinc-700 dark:text-zinc-400 hover:text-black dark:hover:text-white transition-colors" aria-label="GitHub">
                 <GithubIcon className="w-5 h-5" />
               </a>
-              <a href={PORTFOLIO_DATA.personal.linkedin} target="_blank" className="p-2.5 rounded-lg bg-zinc-200 dark:bg-zinc-900 border border-zinc-300 dark:border-zinc-800 text-zinc-700 dark:text-zinc-400 hover:text-black dark:hover:text-white transition-colors" aria-label="LinkedIn">
+              <a href={PORTFOLIO_DATA.personal.linkedin} target="_blank" rel="noopener noreferrer" className="p-2.5 rounded-lg bg-zinc-200 dark:bg-zinc-900 border border-zinc-300 dark:border-zinc-800 text-zinc-700 dark:text-zinc-400 hover:text-black dark:hover:text-white transition-colors" aria-label="LinkedIn">
                 <LinkedinIcon className="w-5 h-5" />
               </a>
               <a href={`mailto:${PORTFOLIO_DATA.personal.email}`} className="p-2.5 rounded-lg bg-zinc-200 dark:bg-zinc-900 border border-zinc-300 dark:border-zinc-800 text-zinc-700 dark:text-zinc-400 hover:text-black dark:hover:text-white transition-colors" aria-label="Email">
