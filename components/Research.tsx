@@ -23,7 +23,7 @@ export default function Research() {
         </div>
 
         {/* Main Research Paper Card / Lab Interface with Deep Bottle Green + White + Random Accents */}
-        <div className="p-8 sm:p-10 rounded-3xl bg-gradient-to-br from-emerald-950/10 via-zinc-100/80 to-teal-950/10 dark:from-emerald-950/30 dark:via-zinc-900/40 dark:to-teal-950/20 border border-emerald-800/30 dark:border-emerald-700/30 backdrop-blur-2xl shadow-2xl relative overflow-hidden glow-box transition-colors duration-300">
+        <div className="p-8 sm:p-10 rounded-3xl bg-gradient-to-br from-emerald-950/10 via-zinc-100/80 to-teal-950/10 dark:from-emerald-950/30 dark:via-zinc-900/40 dark:to-teal-950/20 border border-emerald-800/30 dark:border-emerald-700/30 md:backdrop-blur-2xl shadow-2xl relative overflow-hidden glow-box transition-colors duration-300">
 
           {/* Ambient Bottle Green Glow Accent */}
           <div className="absolute -top-24 -right-24 w-96 h-96 bg-emerald-600/10 rounded-full blur-[100px] pointer-events-none" />

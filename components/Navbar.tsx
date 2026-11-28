@@ -31,7 +31,7 @@ export default function Navbar() {
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         scrolled
-          ? "bg-background/80 backdrop-blur-md border-b border-zinc-200 dark:border-zinc-800/80 py-4 shadow-2xl"
+          ? "bg-background/80 md:backdrop-blur-md border-b border-zinc-200 dark:border-zinc-800/80 py-4 shadow-2xl"
           : "bg-transparent py-6"
       }`}
     >
@@ -85,7 +85,7 @@ export default function Navbar() {
 
       {/* Mobile menu */}
       {isOpen && (
-        <div className="md:hidden absolute top-full left-0 right-0 bg-background/95 backdrop-blur-xl border-b border-zinc-200 dark:border-zinc-800 p-6 shadow-2xl flex flex-col gap-4 animate-in fade-in slide-in-from-top-4">
+        <div className="md:hidden absolute top-full left-0 right-0 bg-background/95 md:backdrop-blur-xl border-b border-zinc-200 dark:border-zinc-800 p-6 shadow-2xl flex flex-col gap-4 animate-in fade-in slide-in-from-top-4">
           {navLinks.map((link) => (
             <a
               key={link.name}

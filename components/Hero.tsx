@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import Image from "next/image";
 import { motion, useMotionValue, useSpring, useTransform } from "framer-motion";
 import { ArrowRightIcon, GithubIcon, LinkedinIcon, MailIcon, TerminalIcon } from "@/components/Icons";
 import { PORTFOLIO_DATA } from "@/data/portfolio-data";
@@ -22,6 +23,7 @@ export default function Hero() {
   const rotateY = useTransform(mouseXSpring, [-0.5, 0.5], ["-10deg", "10deg"]);
 
   const handleMouseMove = (e: React.MouseEvent) => {
+    if (typeof window !== "undefined" && window.matchMedia("(pointer: coarse)").matches) return;
     const rect = (e.currentTarget as HTMLElement).getBoundingClientRect();
     const width = rect.width;
     const height = rect.height;
@@ -124,9 +126,12 @@ export default function Hero() {
               </div>
 
               {/* Portrait */}
-              <img
+              <Image
                 src="/hero-portrait.jpg"
                 alt={PORTFOLIO_DATA.personal.name}
+                width={500}
+                height={625}
+                priority
                 className="w-full h-full object-cover relative z-10"
               />
 

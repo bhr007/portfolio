@@ -37,7 +37,7 @@ export default function About() {
 
           {/* Education & Academic Record */}
           <div className="lg:col-span-5 space-y-6">
-            <div className="p-6 rounded-2xl bg-zinc-200/50 dark:bg-zinc-900/60 border border-zinc-300 dark:border-zinc-800 backdrop-blur-xl space-y-6 shadow-xl transition-colors duration-300">
+            <div className="p-6 rounded-2xl bg-zinc-200/50 dark:bg-zinc-900/60 border border-zinc-300 dark:border-zinc-800 md:backdrop-blur-xl space-y-6 shadow-xl transition-colors duration-300">
               <div className="flex items-center gap-3 pb-4 border-b border-zinc-300 dark:border-zinc-800">
                 <div className="p-2 rounded-lg bg-primary/10 text-primary">
                   <GraduationCapIcon className="w-6 h-6" />

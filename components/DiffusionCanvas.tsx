@@ -40,10 +40,10 @@ export default function DiffusionCanvas() {
     updateSize();
 
     const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    if (prefersReducedMotion) return;
-
     const isMobile = window.innerWidth < 768;
-    const particleCount = isMobile ? 50 : 160;
+    if (prefersReducedMotion || isMobile) return;
+
+    const particleCount = 160;
 
     const updateParticles = () => {
       const isDark = document.documentElement.classList.contains("dark");
@@ -205,7 +205,7 @@ export default function DiffusionCanvas() {
   return (
     <canvas
       ref={canvasRef}
-      className="fixed inset-0 pointer-events-none z-50 opacity-100 dark:mix-blend-screen"
+      className="hidden md:block fixed inset-0 pointer-events-none z-50 opacity-100 dark:mix-blend-screen"
       aria-hidden="true"
     />
   );

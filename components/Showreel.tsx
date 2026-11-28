@@ -61,6 +61,7 @@ export default function Showreel() {
                 <iframe
                   src={getEmbedUrl(showreel.videoUrl)}
                   className="w-full h-full"
+                  loading="lazy"
                   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                   allowFullScreen
                 />

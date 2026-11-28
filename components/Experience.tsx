@@ -35,7 +35,7 @@ export default function ExperienceSection() {
               {currentRoles.map((exp: Experience, idx: number) => (
                 <div
                   key={idx}
-                  className="p-6 rounded-2xl bg-zinc-100 dark:bg-zinc-900/40 border border-zinc-200 dark:border-zinc-800/80 backdrop-blur-xl space-y-4 shadow-xl glow-box transition-colors duration-300"
+                  className="p-6 rounded-2xl bg-zinc-100 dark:bg-zinc-900/40 border border-zinc-200 dark:border-zinc-800/80 md:backdrop-blur-xl space-y-4 shadow-xl glow-box transition-colors duration-300"
                 >
                   <div className="flex items-start justify-between gap-4">
                     <div>
@@ -71,7 +71,7 @@ export default function ExperienceSection() {
               {previousRoles.map((exp: Experience, idx: number) => (
                 <div
                   key={idx}
-                  className="p-6 rounded-2xl bg-zinc-100/60 dark:bg-zinc-900/20 border border-zinc-200 dark:border-zinc-800/50 backdrop-blur-xl space-y-3 transition-colors duration-300"
+                  className="p-6 rounded-2xl bg-zinc-100/60 dark:bg-zinc-900/20 border border-zinc-200 dark:border-zinc-800/50 md:backdrop-blur-xl space-y-3 transition-colors duration-300"
                 >
                   <div className="flex items-start justify-between gap-4">
                     <div>
