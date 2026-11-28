@@ -64,7 +64,7 @@ export const PORTFOLIO_DATA = {
   showreel: {
     title: "Selected Visual Stories",
     subtitle: "A collection of moments, perspectives, and immersive narratives shaped through precision editing and motion design.",
-    videoUrl: "https://youtu.be/qq64DOIlftw", // Editable showreel video URL placeholder
+    videoUrl: "https://youtu.be/x61ubToybSc?si=bRkjR_BCO-1gJk3S", // Editable showreel video URL placeholder
     duration: "",
     tags: ["VIDEO EDITING", "360° / VR", "MOTION", "COMMERCIALS"]
   },
